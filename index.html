@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src wss:; base-uri 'none'; form-action 'none'">
+<title>Thử kết nối</title>
+<link rel="stylesheet" href="trang.css">
+</head>
+<body>
+<main>
+  <section id="chon">
+    <h1>Thử kết nối</h1>
+    <p>Điện thoại đang dùng mạng nào?</p>
+    <div id="ds-mang"></div>
+    <p class="nho">Trang chỉ thử xem điện thoại có nối được với laptop không. Không hỏi tên, số điện thoại.</p>
+  </section>
+  <section id="ket" hidden>
+    <h1 id="to">Đang nối...</h1>
+    <p id="ro">Giữ màn hình sáng, chờ tối đa 1 phút.</p>
+    <p class="nho" id="ma"></p>
+    <button id="lai" hidden>Thử lại</button>
+  </section>
+  <noscript><h1>Trình duyệt này đang tắt JavaScript nên không thử được.</h1></noscript>
+</main>
+<script type="module" src="trang.js"></script>
+</body>
+</html>
